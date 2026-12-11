@@ -3,362 +3,868 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdelrahman Abaza | Electronics & Communication Engineer & Software Developer</title>
-    <meta name="description" content="Portfolio of Abdelrahman Abaza, an Electronics and Communication Engineering undergraduate skilled in Software Development, Cybersecurity, and Networking.">
+    <title>Abdelrahman Abaza | Full-Stack, ERP &amp; Automation Engineer</title>
+    <meta name="description" content="Portfolio of Abdelrahman Abaza — Full-Stack Software Engineer building production ERP systems, SaaS marketplaces, B2B industrial platforms, and Python automation pipelines.">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Background Elements -->
-    <div class="bg-shape shape-1"></div>
-    <div class="bg-shape shape-2"></div>
-    <div class="bg-shape shape-3"></div>
+    <!-- Top Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <nav class="navbar">
-        <div class="nav-content">
-            <a href="#home" class="logo">A<span>.Abaza</span></a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <!-- Ambient Background Layer -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-shape shape-1" aria-hidden="true"></div>
+    <div class="bg-shape shape-2" aria-hidden="true"></div>
+    <div class="bg-shape shape-3" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#home" class="logo">
+                <span class="logo-mark">&lt;/&gt;</span>
+                <span>A<span>.Abaza</span></span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#capabilities" class="nav-link">Capabilities</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Stack</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <div class="menu-btn">
-                <i class="fas fa-bars"></i>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire / Collaborate</a>
+                <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
     <main>
-        <!-- Hero Section -->
+        <!-- 1. Hero Section -->
         <section id="home" class="hero section">
-            <div class="hero-content fade-in">
-                <h1 class="name">Hi, I'm Abdelrahman Abaza</h1>
-                <h2 class="title">Backend Developer & Software Engineer</h2>
-                <p class="summary">I build reliable, scalable, and business-focused software systems that turn messy operations into clean digital workflows.</p>
-                <div class="cta-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            <div class="container hero-grid">
+                <div class="hero-content fade-in">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>Available for Software Engineering Roles &amp; Systems Architecture</span>
+                    </div>
+
+                    <h1 class="name">Abdelrahman Abaza</h1>
+                    <h2 class="title">Full-Stack Software Engineer <span class="title-sep">•</span> <span class="highlight">ERP &amp; Automation Architect</span></h2>
+                    <p class="summary">
+                        I design and ship production-grade software that turns complex business operations into fast, reliable digital workflows—spanning <strong>ASP.NET Core</strong> enterprise backends, <strong>Next.js / React</strong> SaaS platforms, <strong>Electron</strong> offline-first desktop ERPs, and <strong>Python</strong> automation engines.
+                    </p>
+
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> Explore 7 Case Studies
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-paper-plane"></i> Get In Touch
+                        </a>
+                        <button type="button" class="btn btn-ghost copy-email-btn" data-email="abazaa050@gmail.com">
+                            <i class="far fa-copy"></i> <span>Copy Email</span>
+                        </button>
+                    </div>
+
+                    <!-- Proof & Metrics Strip -->
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <span class="metric-value">7</span>
+                            <span class="metric-label">Production Systems</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">3</span>
+                            <span class="metric-label">Core Stacks (.NET / Next.js / Python)</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">HCIA</span>
+                            <span class="metric-label">Huawei Security Certified</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">GDSC</span>
+                            <span class="metric-label">Technical Lead</span>
+                        </div>
+                    </div>
                 </div>
-            </div>
-            <div class="hero-image fade-in">
-                <div class="profile-image-container">
-                    <img src="assets/WhatsApp%20Image%202026-05-10%20at%201.23.34%20AM.jpeg" alt="Abdelrahman Abaza" class="profile-img">
+
+                <div class="hero-visual fade-in">
+                    <div class="hero-card glass-card">
+                        <div class="hero-card-top">
+                            <div class="profile-image-container">
+                                <img src="assets/WhatsApp%20Image%202026-05-10%20at%201.23.34%20AM.jpeg" alt="Abdelrahman Abaza" class="profile-img">
+                            </div>
+                            <div class="hero-card-id">
+                                <span class="mono-tag">// ENGINEER PROFILE</span>
+                                <h3>Abdelrahman Abaza</h3>
+                                <p>Cairo, Egypt • UTC+2</p>
+                            </div>
+                        </div>
+
+                        <div class="spec-list">
+                            <div class="spec-row">
+                                <span class="spec-key">Primary Focus</span>
+                                <span class="spec-val">ERP, SaaS &amp; Data Pipelines</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-key">Education</span>
+                                <span class="spec-val">B.Eng. ECE — Zagazig (2027)</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-key">Training</span>
+                                <span class="spec-val">DEPI &amp; ITI Full-Stack .NET</span>
+                            </div>
+                            <div class="spec-row">
+                                <span class="spec-key">Core Principle</span>
+                                <span class="spec-val accent">Clean Arch &amp; Ledger Integrity</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-card-socials">
+                            <a href="https://github.com/Abaza44" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/abaza-dev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i> LinkedIn
+                            </a>
+                            <a href="https://wa.me/201149047545" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
+        <!-- 2. Core Capabilities -->
+        <section id="capabilities" class="capabilities section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <div>
+                        <span class="section-eyebrow">// WHAT I BUILD</span>
+                        <h2>Core Engineering Capabilities</h2>
+                    </div>
+                    <div class="line"></div>
+                </div>
+
+                <div class="capabilities-grid">
+                    <div class="glass-card capability-card fade-in">
+                        <div class="cap-icon"><i class="fas fa-cubes"></i></div>
+                        <h3>Enterprise ERP &amp; Financial Systems</h3>
+                        <p>Transaction-safe inventory, FIFO batch costing, invoicing, and ledger engines built with strict decimal/integer-piastre math and multi-role access control.</p>
+                        <ul class="cap-list">
+                            <li><i class="fas fa-check"></i> Local-first Electron + SQLite WASM apps</li>
+                            <li><i class="fas fa-check"></i> ASP.NET Core MVC &amp; REST APIs + SQL Server</li>
+                            <li><i class="fas fa-check"></i> Arabic RTL workflows &amp; A4 PDF statements</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card capability-card fade-in">
+                        <div class="cap-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>Full-Stack SaaS &amp; B2B Platforms</h3>
+                        <p>End-to-end web products from relational Prisma/EF Core schemas to high-conversion responsive UIs, payment gateways, and interactive 3D/map experiences.</p>
+                        <ul class="cap-list">
+                            <li><i class="fas fa-check"></i> Next.js App Router, TypeScript &amp; NextAuth</li>
+                            <li><i class="fas fa-check"></i> Stripe, PayPal &amp; SignalR real-time flows</li>
+                            <li><i class="fas fa-check"></i> Bilingual EN/AR with Three.js &amp; Leaflet</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card capability-card fade-in">
+                        <div class="cap-icon"><i class="fas fa-robot"></i></div>
+                        <h3>Data Pipelines &amp; Outreach Automation</h3>
+                        <p>Automated B2B discovery, website validation, contact extraction, and multi-channel outreach tools backed by clean analytics dashboards and desktop consoles.</p>
+                        <ul class="cap-list">
+                            <li><i class="fas fa-check"></i> Playwright, Selenium &amp; Scrapling pipelines</li>
+                            <li><i class="fas fa-check"></i> Fuzzy deduplication &amp; CSV/Excel exports</li>
+                            <li><i class="fas fa-check"></i> Zoho SMTP, WhatsApp &amp; Chart.js reporting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About & Engineering DNA -->
         <section id="about" class="about section">
-            <div class="section-header fade-in">
-                <h2>About Me</h2>
-                <div class="line"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-text fade-in">
-                    <h3>Career Objective</h3>
-                    <p>Skilled in designing and developing software solutions, with hands-on experience in web applications, mobile-controlled systems, and smart devices. HCIA-certified in Network Security and proficient in C++, Python, and C#. Solid understanding of networking principles, operating systems (Linux/Windows), and database management. Seeking a challenging software development internship to apply technical expertise and contribute to innovative tech projects.</p>
+            <div class="container">
+                <div class="section-header fade-in">
+                    <div>
+                        <span class="section-eyebrow">// BACKGROUND &amp; MINDSET</span>
+                        <h2>About Me &amp; Engineering DNA</h2>
+                    </div>
+                    <div class="line"></div>
                 </div>
-                <div class="education fade-in">
-                    <h3>Education</h3>
-                    <div class="glass-card edu-card">
-                        <div class="edu-header">
-                            <h4>Bachelor of Engineering in Electronics and Communication</h4>
-                            <span class="year">Expected July 2027</span>
+
+                <div class="about-bento">
+                    <div class="glass-card bento-story fade-in">
+                        <h3>Engineering with Business Context</h3>
+                        <p>
+                            I'm an Electronics and Communication Engineering undergraduate at Zagazig University and a software engineer focused on building practical, resilient systems. Whether it's preventing race conditions and floating-point errors in accounting software, structuring Clean Architecture backends, or automating B2B lead pipelines, I care deeply about correctness under real-world usage.
+                        </p>
+                        <p>
+                            With formal training from <strong>DEPI</strong>, <strong>ITI</strong>, and <strong>Huawei NTI (HCIA Network Security)</strong>—alongside leading technical initiatives at <strong>GDSC Zagazig</strong>—I bridge low-level systems discipline with modern full-stack product delivery.
+                        </p>
+                        <div class="principles-row">
+                            <span class="principle-pill"><i class="fas fa-shield-alt"></i> Security-First Auth &amp; RBAC</span>
+                            <span class="principle-pill"><i class="fas fa-check-double"></i> Automated Verification &amp; Tests</span>
+                            <span class="principle-pill"><i class="fas fa-tachometer-alt"></i> Clean Architecture &amp; Performance</span>
                         </div>
-                        <p class="uni">Zagazig University, Zagazig, Egypt</p>
-                        <p class="gpa">GPA: <span class="highlight">3.2/4.0</span></p>
+                    </div>
+
+                    <div class="bento-side">
+                        <div class="glass-card edu-card fade-in">
+                            <div class="card-badge-row">
+                                <span class="mono-tag">EDUCATION</span>
+                                <span class="year">Expected July 2027</span>
+                            </div>
+                            <h4>B.Eng. in Electronics &amp; Communication</h4>
+                            <p class="uni">Zagazig University, Egypt</p>
+                            <div class="gpa-bar">
+                                <span>Cumulative GPA</span>
+                                <span class="highlight">3.2 / 4.0</span>
+                            </div>
+                        </div>
+
+                        <div class="glass-card lead-card fade-in">
+                            <div class="card-badge-row">
+                                <span class="mono-tag">LEADERSHIP</span>
+                                <span class="year">2024 – Present</span>
+                            </div>
+                            <h4>Technical Lead — GDSC Zagazig</h4>
+                            <p>Directing technical workshops, mentoring student developers, and shipping collaborative engineering initiatives.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Skills Section -->
+        <!-- 4. Technical Arsenal -->
         <section id="skills" class="skills section">
-            <div class="section-header fade-in">
-                <h2>Technical Skills</h2>
-                <div class="line"></div>
-            </div>
-            <div class="skills-grid">
-                <!-- Programming -->
-                <div class="glass-card skill-category fade-in">
-                    <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
-                    <h3>Programming</h3>
-                    <ul class="skill-list">
-                        <li>C++</li>
-                        <li>Python</li>
-                        <li>C#</li>
-                        <li>HTML / CSS / JavaScript</li>
-                        <li>Google Apps Script</li>
-                    </ul>
+            <div class="container">
+                <div class="section-header fade-in">
+                    <div>
+                        <span class="section-eyebrow">// TECHNICAL ARSENAL</span>
+                        <h2>Skills &amp; Tech Stack</h2>
+                    </div>
+                    <div class="line"></div>
                 </div>
-                <!-- Cybersecurity -->
-                <div class="glass-card skill-category fade-in">
-                    <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
-                    <h3>Cybersecurity</h3>
-                    <ul class="skill-list">
-                        <li>Network Security Principles (HCIA)</li>
-                        <li>Vulnerability Assessment</li>
-                        <li>Encryption & Identity Mgmt</li>
-                        <li>Firewalls & IDS</li>
-                    </ul>
+
+                <div class="skills-grid">
+                    <!-- Backend & Architecture -->
+                    <div class="glass-card skill-category fade-in">
+                        <div class="skill-icon"><i class="fas fa-server"></i></div>
+                        <h3>Backend &amp; Architecture</h3>
+                        <p class="skill-sub">APIs, domain modeling &amp; payments</p>
+                        <div class="skill-pills">
+                            <span>C# / ASP.NET Core 8 &amp; 9</span>
+                            <span>Entity Framework Core</span>
+                            <span>Clean Architecture</span>
+                            <span>REST APIs &amp; JWT</span>
+                            <span>Python</span>
+                            <span>C++</span>
+                            <span>SignalR</span>
+                            <span>Stripe &amp; PayPal</span>
+                        </div>
+                    </div>
+
+                    <!-- Frontend & Desktop -->
+                    <div class="glass-card skill-category fade-in">
+                        <div class="skill-icon"><i class="fas fa-desktop"></i></div>
+                        <h3>Frontend &amp; Desktop</h3>
+                        <p class="skill-sub">Interactive &amp; bilingual UIs</p>
+                        <div class="skill-pills">
+                            <span>Next.js (14–16)</span>
+                            <span>React (18–19)</span>
+                            <span>TypeScript</span>
+                            <span>Electron 33</span>
+                            <span>Tailwind CSS</span>
+                            <span>shadcn/ui &amp; Radix</span>
+                            <span>Three.js &amp; Leaflet</span>
+                            <span>RTL / LTR Localization</span>
+                        </div>
+                    </div>
+
+                    <!-- Databases & Automation -->
+                    <div class="glass-card skill-category fade-in">
+                        <div class="skill-icon"><i class="fas fa-database"></i></div>
+                        <h3>Data, Automation &amp; DBs</h3>
+                        <p class="skill-sub">Persistence, scraping &amp; reporting</p>
+                        <div class="skill-pills">
+                            <span>SQL Server</span>
+                            <span>SQLite / SQLite WASM</span>
+                            <span>Prisma ORM</span>
+                            <span>MongoDB</span>
+                            <span>Playwright &amp; Selenium</span>
+                            <span>Pandas &amp; Scrapling</span>
+                            <span>Chart.js &amp; Recharts</span>
+                            <span>Docker &amp; Git</span>
+                        </div>
+                    </div>
+
+                    <!-- Cybersecurity & Networking -->
+                    <div class="glass-card skill-category fade-in">
+                        <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Security &amp; Networking</h3>
+                        <p class="skill-sub">HCIA-certified foundations</p>
+                        <div class="skill-pills">
+                            <span>HCIA Network Security</span>
+                            <span>NextAuth &amp; Identity</span>
+                            <span>BCrypt &amp; Encryption</span>
+                            <span>Vulnerability Assessment</span>
+                            <span>Firewalls &amp; IDS</span>
+                            <span>TCP/IP Networking</span>
+                            <span>Linux / Windows OS</span>
+                        </div>
+                    </div>
                 </div>
-                <!-- Networking -->
-                <div class="glass-card skill-category fade-in">
-                    <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
-                    <h3>Networking & OS</h3>
-                    <ul class="skill-list">
-                        <li>TCP/IP Protocols</li>
-                        <li>Network Config & Troubleshooting</li>
-                        <li>Linux / Windows OS</li>
-                    </ul>
-                </div>
-                <!-- Databases & Tools -->
-                <div class="glass-card skill-category fade-in">
-                    <div class="skill-icon"><i class="fas fa-database"></i></div>
-                    <h3>Databases & Tools</h3>
-                    <ul class="skill-list">
-                        <li>SQL, SQL Server, MongoDB</li>
-                        <li>Git & GitHub</li>
-                        <li>Visual Studio, Arduino IDE</li>
-                        <li>OOP, Algorithms, SDLC</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="soft-skills fade-in">
-                <h3>Soft Skills</h3>
-                <div class="tags">
-                    <span class="tag">Problem-Solving</span>
-                    <span class="tag">Analytical Thinking</span>
-                    <span class="tag">Leadership</span>
-                    <span class="tag">Teamwork</span>
-                    <span class="tag">Communication</span>
-                    <span class="tag">Event Organization</span>
-                    <span class="tag">Adaptability</span>
-                    <span class="tag">Proactive Learner</span>
+
+                <div class="soft-skills glass-card fade-in">
+                    <span class="mono-tag">CORE STRENGTHS</span>
+                    <div class="tags">
+                        <span class="tag">Systems Thinking</span>
+                        <span class="tag">Problem-Solving</span>
+                        <span class="tag">Technical Leadership</span>
+                        <span class="tag">Analytical Debugging</span>
+                        <span class="tag">Clean Documentation</span>
+                        <span class="tag">Cross-Functional Collaboration</span>
+                        <span class="tag">Rapid Prototyping</span>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- Experience Section -->
+        <!-- 5. Experience & Training -->
         <section id="experience" class="experience section">
-            <div class="section-header fade-in">
-                <h2>Experience & Internships</h2>
-                <div class="line"></div>
-            </div>
-            <div class="timeline">
-                <!-- DEPI -->
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="glass-card timeline-content">
-                        <div class="timeline-header">
-                            <h3>Full-Stack Trainee</h3>
-                            <span class="date">Jul 2025 – Dec 2025</span>
+            <div class="container">
+                <div class="section-header fade-in">
+                    <div>
+                        <span class="section-eyebrow">// CAREER &amp; TRAINING</span>
+                        <h2>Experience &amp; Certifications</h2>
+                    </div>
+                    <div class="line"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- GDSC -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Technical Lead</h3>
+                                    <h4 class="company">GDSC — Zagazig University Chapter</h4>
+                                </div>
+                                <span class="date">2024 – Present</span>
+                            </div>
+                            <ul>
+                                <li>Leading technical tracks, hands-on engineering workshops, and student project teams.</li>
+                                <li>Guiding architecture reviews and best practices across web and backend initiatives.</li>
+                            </ul>
                         </div>
-                        <h4 class="company">Digital Egypt Pioneers Initiative – DEPI</h4>
-                        <ul>
-                            <li>Developed full-stack applications using C#, ASP.NET, .NET Core.</li>
-                            <li>Built RESTful APIs and implemented server-side business logic.</li>
-                            <li>Applied debugging, testing, and performance optimization techniques.</li>
-                        </ul>
+                    </div>
+
+                    <!-- DEPI -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Full-Stack .NET Trainee</h3>
+                                    <h4 class="company">Digital Egypt Pioneers Initiative (DEPI)</h4>
+                                </div>
+                                <span class="date">Jul 2025 – Dec 2025</span>
+                            </div>
+                            <ul>
+                                <li>Built full-stack web applications using C#, ASP.NET Core MVC, and Entity Framework Core.</li>
+                                <li>Designed RESTful APIs, layered business logic, and SQL Server relational schemas.</li>
+                                <li>Applied integration verification, debugging, and query performance optimization.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- ITI -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Full-Stack .NET Track Trainee</h3>
+                                    <h4 class="company">Information Technology Institution (ITI)</h4>
+                                </div>
+                                <span class="date">2024 – 2025</span>
+                            </div>
+                            <ul>
+                                <li>Completed intensive Summer Scholarship training in Full-Stack .NET engineering, OOP, and database design.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Huawei -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Huawei Network Security (HCIA) Trainee</h3>
+                                    <h4 class="company">National Telecommunication Institute (NTI)</h4>
+                                </div>
+                                <span class="date">Nov 2024 – Dec 2024</span>
+                            </div>
+                            <ul>
+                                <li>Studied network security architecture, defense against SQL Injection, Phishing, Ransomware, and DDoS.</li>
+                                <li>Configured encryption, identity management principles, firewalls, and Intrusion Detection Systems (IDS).</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
-                <!-- ITI -->
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="glass-card timeline-content">
-                        <div class="timeline-header">
-                            <h3>Full Stack .NET Track Trainee</h3>
-                            <span class="date">2024 - 2025</span>
-                        </div>
-                        <h4 class="company">Information Technology Institution (ITI)</h4>
-                        <ul>
-                            <li>Summer Scholarship – Full Stack .NET Track.</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Huawei -->
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="glass-card timeline-content">
-                        <div class="timeline-header">
-                            <h3>Huawei Network Security (HCIA) Trainee</h3>
-                            <span class="date">Nov 2024 – Dec 2024</span>
-                        </div>
-                        <h4 class="company">National Telecommunication Institute (NTI)</h4>
-                        <ul>
-                            <li>Key Learnings: Network Security Basics, Cyber Threats (SQL Injection, Phishing, Ransomware, DDoS Attacks).</li>
-                            <li>Encryption & Identity Management, Firewalls, and Intrusion Detection Systems (IDS).</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="section-header fade-in" style="margin-top: 4rem;">
-                <h2>Extracurricular Activities</h2>
-                <div class="line"></div>
-            </div>
-            <div class="glass-card extra-card fade-in">
-                <div class="timeline-header">
-                    <h3>Technical Lead</h3>
-                    <span class="date">2024 – Present</span>
-                </div>
-                <h4 class="company">GDSC Zagazig University Chapter</h4>
-                <p>Leading technical initiatives and projects within the club.</p>
             </div>
         </section>
 
-        <!-- Projects Section -->
+        <!-- 6. Curated Projects Showcase -->
         <section id="projects" class="projects section">
-            <div class="section-header fade-in">
-                <h2>Featured Projects</h2>
-                <div class="line"></div>
-            </div>
-            <div class="projects-grid">
-                <!-- UG-Bridge -->
-                <div class="glass-card project-card fade-in">
-                    <img src="assets/Screenshot%202026-02-20%20155932.png" alt="UG-Bridge" class="project-image">
-                    <div class="project-content">
-                        <div class="project-top">
-                            <i class="far fa-folder-open folder-icon"></i>
-                            <div class="project-links">
-                                <a href="https://github.com/Abaza44/ug-bridge" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <h3 class="project-title">UG-Bridge</h3>
-                        <p class="project-desc">Professional marketplace platform connecting verified industry experts with clients for consultations. Featuring multi-role authentication, session booking, social feed, and real-time notifications.</p>
+            <div class="container">
+                <div class="section-header fade-in">
+                    <div>
+                        <span class="section-eyebrow">// SELECTED WORK</span>
+                        <h2>Featured Case Studies</h2>
                     </div>
-                    <div class="project-tech">
-                        <span>Next.js</span>
-                        <span>TypeScript</span>
-                        <span>Prisma</span>
-                        <span>NextAuth.js</span>
-                    </div>
+                    <div class="line"></div>
                 </div>
 
-                <!-- Global Contact Scraper -->
-                <div class="glass-card project-card fade-in">
-                    <img src="assets/Screenshot%202026-04-22%20235801.png" alt="Global Contact Scraper" class="project-image">
-                    <div class="project-content">
-                        <div class="project-top">
-                            <i class="far fa-folder-open folder-icon"></i>
-                            <div class="project-links">
-                                <a href="https://github.com/Abaza44/Scraper" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <h3 class="project-title">Global Contact Scraper</h3>
-                        <p class="project-desc">End-to-end B2B lead generation and outreach automation system. Automated company scraping, AI-assisted classification, and multi-channel outreach via Zoho SMTP and WhatsApp.</p>
-                    </div>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>Selenium</span>
-                        <span>Tkinter</span>
-                    </div>
+                <!-- Interactive Category Filters -->
+                <div class="project-filters fade-in" role="tablist" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+                        All <span class="filter-count">7</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="erp" role="tab" aria-selected="false">
+                        ERP &amp; Enterprise <span class="filter-count">2</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">
+                        Full-Stack Web <span class="filter-count">4</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="automation" role="tab" aria-selected="false">
+                        Data &amp; Automation <span class="filter-count">1</span>
+                    </button>
                 </div>
 
-                <!-- Bookify -->
-                <div class="glass-card project-card fade-in">
-                    <img src="assets/Screenshot%202025-12-12%20004257.png" alt="Bookify" class="project-image">
-                    <div class="project-content">
-                        <div class="project-top">
-                            <i class="far fa-folder-open folder-icon"></i>
-                            <div class="project-links">
-                                <a href="https://github.com/AhmedAshrafMosad/BookifyHotelReservationSystem.git" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <div class="projects-grid">
+                    <!-- 1. Graphix Flow -->
+                    <article class="glass-card project-card fade-in" data-category="erp" data-project-id="graphix-flow">
+                        <div class="project-media">
+                            <img src="assets/preview-graphix-flow.svg" alt="Graphix Flow Studio ERP Preview" class="project-image" loading="lazy">
+                            <span class="project-category-badge">ERP &amp; Enterprise</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-top">
+                                <span class="project-index">01</span>
+                                <div class="project-links">
+                                    <button type="button" class="details-trigger" data-project-id="graphix-flow" aria-label="View Graphix Flow Details">
+                                        <i class="fas fa-expand-alt"></i> Case Study
+                                    </button>
+                                </div>
+                            </div>
+                            <h3 class="project-title">Graphix Flow</h3>
+                            <p class="project-desc">Offline-first Graphic Studio ERP &amp; Financial Management desktop app featuring integer-piastre accounting, Kanban workflows, monthly retainers, live time tracking, and printable A4 client statements.</p>
+                            <ul class="project-highlights">
+                                <li><i class="fas fa-check-circle"></i> 100% offline SQLite WASM with rollback-safe backups</li>
+                                <li><i class="fas fa-check-circle"></i> 12/12 automated accounting &amp; workflow tests passing</li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>Electron 33</span>
+                                <span>React 18</span>
+                                <span>TypeScript</span>
+                                <span>SQLite WASM</span>
                             </div>
                         </div>
-                        <h3 class="project-title">Bookify Hotel Reservation</h3>
-                        <p class="project-desc">Full-stack Hotel Reservation System with secure user authentication, an admin dashboard, real-time booking management, and integrated payment gateways (PayPal & Stripe).</p>
-                    </div>
-                    <div class="project-tech">
-                        <span>C#</span>
-                        <span>ASP.NET</span>
-                        <span>SQL Server</span>
-                    </div>
-                </div>
+                    </article>
 
-                <!-- Game Store -->
-                <div class="glass-card project-card fade-in">
-                    <div class="project-content">
-                        <div class="project-top">
-                            <i class="far fa-folder-open folder-icon"></i>
-                            <div class="project-links">
-                                <a href="https://github.com/Abaza44/GameStore" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <!-- 2. Building Materials ERP -->
+                    <article class="glass-card project-card fade-in" data-category="erp" data-project-id="building-materials-erp">
+                        <div class="project-media">
+                            <img src="assets/Screenshot%202026-04-23%20131338.png" alt="Building Materials ERP Dashboard" class="project-image" loading="lazy">
+                            <span class="project-category-badge">ERP &amp; Enterprise</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-top">
+                                <span class="project-index">02</span>
+                                <div class="project-links">
+                                    <button type="button" class="details-trigger" data-project-id="building-materials-erp" aria-label="View Building Materials ERP Details">
+                                        <i class="fas fa-expand-alt"></i> Case Study
+                                    </button>
+                                    <a href="https://github.com/Abaza44/MaterialManagement_Final" target="_blank" rel="noopener noreferrer" aria-label="Building Materials ERP GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">Building Materials ERP</h3>
+                            <p class="project-desc">Enterprise inventory and FIFO accounting platform for building materials operations—managing sales and purchase invoices, stock batches, reservations, returns, equipment maintenance, and client ledgers.</p>
+                            <ul class="project-highlights">
+                                <li><i class="fas fa-check-circle"></i> FIFO batch costing, reservations &amp; supervisor returns</li>
+                                <li><i class="fas fa-check-circle"></i> Custom WhatsApp Web invoice extension + JWT RBAC</li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>ASP.NET Core</span>
+                                <span>EF Core</span>
+                                <span>React 19</span>
+                                <span>SQL Server</span>
                             </div>
                         </div>
-                        <h3 class="project-title">Game Store</h3>
-                        <p class="project-desc">Online platform for selling and managing video games, including inventory tracking, user accounts, order processing, and an integrated payment system.</p>
-                    </div>
-                    <div class="project-tech">
-                        <span>Full-stack</span>
-                        <span>E-commerce</span>
-                    </div>
-                </div>
+                    </article>
 
-                <!-- Material Management -->
-                <div class="glass-card project-card fade-in">
-                    <img src="assets/Screenshot%202026-04-23%20131338.png" alt="Material Management CRM" class="project-image">
-                    <div class="project-content">
-                        <div class="project-top">
-                            <i class="far fa-folder-open folder-icon"></i>
-                            <div class="project-links">
-                                <a href="https://github.com/Abaza44/MaterialManagement_Final" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <!-- 3. Credora (UG-Bridge) -->
+                    <article class="glass-card project-card fade-in" data-category="fullstack" data-project-id="credora">
+                        <div class="project-media">
+                            <img src="assets/Screenshot%202026-02-20%20155932.png" alt="Credora UG-Bridge Marketplace" class="project-image" loading="lazy">
+                            <span class="project-category-badge">Full-Stack Web</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-top">
+                                <span class="project-index">03</span>
+                                <div class="project-links">
+                                    <button type="button" class="details-trigger" data-project-id="credora" aria-label="View Credora UG-Bridge Details">
+                                        <i class="fas fa-expand-alt"></i> Case Study
+                                    </button>
+                                    <a href="https://github.com/Abaza44/ug-bridge" target="_blank" rel="noopener noreferrer" aria-label="Credora UG-Bridge GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">Credora (UG-Bridge)</h3>
+                            <p class="project-desc">Full-stack SaaS marketplace connecting verified industry experts with clients for 1-on-1 consultations, featuring multi-role authentication, dual-confirmed bookings, social feed, and admin verification.</p>
+                            <ul class="project-highlights">
+                                <li><i class="fas fa-check-circle"></i> Role-based NextAuth (Client, Expert, Admin) + Demo Mode</li>
+                                <li><i class="fas fa-check-circle"></i> Dual-party session confirmations &amp; trust scoring</li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>Next.js 16</span>
+                                <span>TypeScript</span>
+                                <span>Prisma</span>
+                                <span>NextAuth</span>
+                                <span>Tailwind v4</span>
                             </div>
                         </div>
-                        <h3 class="project-title">Material Management CRM</h3>
-                        <p class="project-desc">Web-based CRM system to manage inventory, sales, purchases, and client relationships efficiently.</p>
-                    </div>
-                    <div class="project-tech">
-                        <span>CRM</span>
-                        <span>Inventory</span>
-                    </div>
+                    </article>
+
+                    <!-- 4. AMUN Fabrics & Weaves -->
+                    <article class="glass-card project-card fade-in" data-category="fullstack" data-project-id="amun">
+                        <div class="project-media">
+                            <img src="assets/preview-amun.svg" alt="AMUN Fabrics & Weaves 3D Platform Preview" class="project-image" loading="lazy">
+                            <span class="project-category-badge">Full-Stack Web</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-top">
+                                <span class="project-index">04</span>
+                                <div class="project-links">
+                                    <button type="button" class="details-trigger" data-project-id="amun" aria-label="View AMUN Fabrics & Weaves Details">
+                                        <i class="fas fa-expand-alt"></i> Case Study
+                                    </button>
+                                </div>
+                            </div>
+                            <h3 class="project-title">AMUN Fabrics &amp; Weaves</h3>
+                            <p class="project-desc">Bilingual (EN/AR) B2B industrial textile gateway and investor showcase featuring an interactive Three.js 3D facility explorer, Leaflet logistics corridor map, and schema-validated quote builder.</p>
+                            <ul class="project-highlights">
+                                <li><i class="fas fa-check-circle"></i> Interactive 8,000 m² Three.js 3D facility &amp; Leaflet map</li>
+                                <li><i class="fas fa-check-circle"></i> Custom design tokens, JSON-LD SEO &amp; Zod Quote API</li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>Next.js 14</span>
+                                <span>Three.js</span>
+                                <span>Leaflet</span>
+                                <span>RTL/LTR</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. B2B Lead Gen & Outreach Engine -->
+                    <article class="glass-card project-card fade-in" data-category="automation" data-project-id="scraper">
+                        <div class="project-media">
+                            <img src="assets/Screenshot%202026-04-22%20235801.png" alt="B2B Lead Gen & Outreach Console" class="project-image" loading="lazy">
+                            <span class="project-category-badge">Data &amp; Automation</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-top">
+                                <span class="project-index">05</span>
+                                <div class="project-links">
+                                    <button type="button" class="details-trigger" data-project-id="scraper" aria-label="View B2B Lead Gen Details">
+                                        <i class="fas fa-expand-alt"></i> Case Study
+                                    </button>
+                                    <a href="https://github.com/Abaza44/Scraper" target="_blank" rel="noopener noreferrer" aria-label="B2B Lead Gen GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">B2B Lead Gen &amp; Outreach Engine</h3>
+                            <p class="project-desc">End-to-end automated contact scraping and multi-channel outreach suite with a Tkinter operations console, website validation, deduplication pipelines, and Chart.js campaign analytics.</p>
+                            <ul class="project-highlights">
+                                <li><i class="fas fa-check-circle"></i> Multi-source scraping + automated website/email checks</li>
+                                <li><i class="fas fa-check-circle"></i> Zoho SMTP, WhatsApp &amp; LinkedIn outreach + analytics</li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Playwright</span>
+                                <span>Selenium</span>
+                                <span>Chart.js</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. Bookify -->
+                    <article class="glass-card project-card fade-in" data-category="fullstack" data-project-id="bookify">
+                        <div class="project-media">
+                            <img src="assets/Screenshot%202025-12-12%20004257.png" alt="Bookify Hotel Reservation Admin Dashboard" class="project-image" loading="lazy">
+                            <span class="project-category-badge">Full-Stack Web</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-top">
+                                <span class="project-index">06</span>
+                                <div class="project-links">
+                                    <button type="button" class="details-trigger" data-project-id="bookify" aria-label="View Bookify Details">
+                                        <i class="fas fa-expand-alt"></i> Case Study
+                                    </button>
+                                    <a href="https://github.com/AhmedAshrafMosad/BookifyHotelReservationSystem.git" target="_blank" rel="noopener noreferrer" aria-label="Bookify GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">Bookify</h3>
+                            <p class="project-desc">Full-stack hotel reservation system structured with Clean Architecture, featuring room availability search, amenity filtering, booking lifecycle management, admin analytics, and Stripe checkout.</p>
+                            <ul class="project-highlights">
+                                <li><i class="fas fa-check-circle"></i> 4-project Clean Architecture (Core, Infra, Tests, Web)</li>
+                                <li><i class="fas fa-check-circle"></i> Stripe checkout, occupancy KPIs &amp; review system</li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>ASP.NET 8 MVC</span>
+                                <span>Clean Architecture</span>
+                                <span>Stripe</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 7. GameStore -->
+                    <article class="glass-card project-card fade-in" data-category="fullstack" data-project-id="gamestore">
+                        <div class="project-media">
+                            <img src="assets/preview-gamestore.svg" alt="GameStore E-Commerce Platform Preview" class="project-image" loading="lazy">
+                            <span class="project-category-badge">Full-Stack Web</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-top">
+                                <span class="project-index">07</span>
+                                <div class="project-links">
+                                    <button type="button" class="details-trigger" data-project-id="gamestore" aria-label="View GameStore Details">
+                                        <i class="fas fa-expand-alt"></i> Case Study
+                                    </button>
+                                    <a href="https://github.com/Abaza44/GameStore" target="_blank" rel="noopener noreferrer" aria-label="GameStore GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <h3 class="project-title">GameStore</h3>
+                            <p class="project-desc">Three-tier digital gaming e-commerce platform with category filtering, publisher &amp; admin dashboards, BCrypt authentication, persistent shopping cart, PayPal payments, and real-time SignalR updates.</p>
+                            <ul class="project-highlights">
+                                <li><i class="fas fa-check-circle"></i> 3-Tier DAL/BLL/PL with BCrypt &amp; role portals</li>
+                                <li><i class="fas fa-check-circle"></i> PayPal checkout flow + SignalR live notifications</li>
+                            </ul>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech">
+                                <span>ASP.NET 8 MVC</span>
+                                <span>EF Core 9</span>
+                                <span>PayPal</span>
+                                <span>SignalR</span>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
+        <!-- 7. Contact Hub -->
         <section id="contact" class="contact section">
-            <div class="section-header fade-in">
-                <h2>Get In Touch</h2>
-                <div class="line"></div>
-            </div>
-            <div class="glass-card contact-content fade-in">
-                <p>I am currently seeking a challenging software development internship to apply my technical expertise. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
-                <div class="contact-info">
-                    <a href="mailto:abazaa050@gmail.com" class="contact-link">
-                        <i class="fas fa-envelope"></i> abazaa050@gmail.com
-                    </a>
-                    <a href="tel:+201149047545" class="contact-link">
-                        <i class="fas fa-phone"></i> (+20) 1149047545
-                    </a>
-                    <a href="https://wa.me/201149047545" target="_blank" class="contact-link">
-                        <i class="fab fa-whatsapp"></i> (+20) 1149047545
-                    </a>
-                    <span class="contact-link location">
-                        <i class="fas fa-map-marker-alt"></i> Cairo, Egypt
-                    </span>
+            <div class="container">
+                <div class="section-header fade-in">
+                    <div>
+                        <span class="section-eyebrow">// LET'S COLLABORATE</span>
+                        <h2>Get In Touch</h2>
+                    </div>
+                    <div class="line"></div>
                 </div>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/abaza-dev/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/Abaza44" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://wa.me/201149047545" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+                <div class="contact-grid">
+                    <div class="glass-card contact-pitch fade-in">
+                        <span class="mono-tag">// OPEN FOR OPPORTUNITIES</span>
+                        <h3>Ready to build your next system or join your engineering team.</h3>
+                        <p>
+                            I'm available for software engineering roles, technical internships, and custom freelance builds—from internal ERPs and SaaS MVPs to automated Python lead pipelines.
+                        </p>
+                        <div class="engagement-list">
+                            <div class="engagement-item">
+                                <i class="fas fa-briefcase"></i>
+                                <div>
+                                    <strong>Software Engineering Roles</strong>
+                                    <span>Backend (.NET / Node), Full-Stack (Next.js / React)</span>
+                                </div>
+                            </div>
+                            <div class="engagement-item">
+                                <i class="fas fa-cogs"></i>
+                                <div>
+                                    <strong>Custom Systems &amp; Automation</strong>
+                                    <span>Business ERPs, B2B Portals, Data &amp; Outreach Tools</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cta-buttons">
+                            <a href="mailto:abazaa050@gmail.com" class="btn btn-primary">
+                                <i class="fas fa-envelope"></i> Send Email
+                            </a>
+                            <a href="https://wa.me/201149047545" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Me
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-channels fade-in">
+                        <h3>Direct Channels</h3>
+                        <div class="channel-cards">
+                            <div class="channel-row">
+                                <a href="mailto:abazaa050@gmail.com" class="channel-link">
+                                    <span class="channel-icon"><i class="fas fa-envelope"></i></span>
+                                    <div>
+                                        <small>Email</small>
+                                        <span>abazaa050@gmail.com</span>
+                                    </div>
+                                </a>
+                                <button type="button" class="copy-icon-btn copy-email-btn" data-email="abazaa050@gmail.com" aria-label="Copy email address" title="Copy email">
+                                    <i class="far fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <a href="tel:+201149047545" class="channel-row channel-link">
+                                <span class="channel-icon"><i class="fas fa-phone"></i></span>
+                                <div>
+                                    <small>Phone</small>
+                                    <span>(+20) 1149047545</span>
+                                </div>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/abaza-dev/" target="_blank" rel="noopener noreferrer" class="channel-row channel-link">
+                                <span class="channel-icon"><i class="fab fa-linkedin-in"></i></span>
+                                <div>
+                                    <small>LinkedIn</small>
+                                    <span>linkedin.com/in/abaza-dev</span>
+                                </div>
+                            </a>
+
+                            <a href="https://github.com/Abaza44" target="_blank" rel="noopener noreferrer" class="channel-row channel-link">
+                                <span class="channel-icon"><i class="fab fa-github"></i></span>
+                                <div>
+                                    <small>GitHub</small>
+                                    <span>github.com/Abaza44</span>
+                                </div>
+                            </a>
+
+                            <div class="channel-row">
+                                <div class="channel-link">
+                                    <span class="channel-icon"><i class="fas fa-map-marker-alt"></i></span>
+                                    <div>
+                                        <small>Location</small>
+                                        <span>Cairo, Egypt</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="cta-buttons" style="justify-content: center; margin-top: 1.5rem;">
-                    <a href="mailto:abazaa050@gmail.com" class="btn btn-primary">Say Hello</a>
-                    <a href="https://wa.me/201149047545" target="_blank" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> WhatsApp Me</a>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Abdelrahman Abaza. Designed & Built with passion.</p>
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-dialog glass-card">
+            <button type="button" id="modal-close" class="modal-close" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-media">
+                <img id="modal-image" src="" alt="" class="modal-image">
+            </div>
+            <div class="modal-body">
+                <span id="modal-category" class="modal-category-badge"></span>
+                <h3 id="modal-title" class="modal-title"></h3>
+                <p id="modal-summary" class="modal-summary"></p>
+
+                <div class="modal-columns">
+                    <div class="modal-block">
+                        <h4><i class="fas fa-star"></i> Key Features</h4>
+                        <ul id="modal-features" class="modal-list"></ul>
+                    </div>
+                    <div class="modal-block">
+                        <h4><i class="fas fa-layer-group"></i> Architecture Highlights</h4>
+                        <ul id="modal-architecture" class="modal-list"></ul>
+                    </div>
+                </div>
+
+                <div class="modal-tech-wrap">
+                    <h4>Tech Stack</h4>
+                    <div id="modal-tech" class="project-tech"></div>
+                </div>
+
+                <div class="modal-actions">
+                    <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View Source on GitHub
+                    </a>
+                    <button type="button" id="modal-dismiss" class="btn btn-secondary">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-mark">&lt;/&gt;</span>
+                    <span>A<span>.Abaza</span></span>
+                </a>
+                <p>Architecting reliable ERP systems, full-stack SaaS platforms, and automation engines from Cairo, Egypt.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#capabilities">Capabilities</a>
+                <a href="#about">About</a>
+                <a href="#skills">Tech Stack</a>
+                <a href="#projects">Case Studies</a>
+            </div>
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="https://github.com/Abaza44" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/abaza-dev/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://wa.me/201149047545" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a href="mailto:abazaa050@gmail.com">Email</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Abdelrahman Abaza. Engineered with precision.</p>
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <i class="fas fa-arrow-up"></i> Top
+            </a>
+        </div>
     </footer>
+
+    <!-- Copy Toast -->
+    <div id="copy-toast" class="copy-toast" role="status" aria-live="polite">
+        <i class="fas fa-check-circle"></i> Email copied to clipboard!
+    </div>
 
     <script src="script.js"></script>
 </body>

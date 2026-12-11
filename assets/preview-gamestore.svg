@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="gs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="gs-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6c63ff"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+    <radialGradient id="gs-glow" cx="75%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#6c63ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6c63ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#gs-bg)"/>
+  <rect width="800" height="450" fill="url(#gs-glow)"/>
+
+  <!-- Top Store Navbar -->
+  <rect x="24" y="20" width="752" height="50" rx="12" fill="#151b2b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="50" cy="45" r="12" fill="url(#gs-accent)"/>
+  <text x="72" y="50" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">GameStore</text>
+  <text x="200" y="49" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Catalog    •    Categories    •    Publisher    •    Orders</text>
+
+  <!-- SignalR Live & Cart Badges -->
+  <rect x="572" y="33" width="98" height="24" rx="12" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.4"/>
+  <circle cx="586" cy="45" r="4" fill="#10b981"/>
+  <text x="596" y="49" fill="#6ee7b7" font-family="monospace" font-size="9">SignalR Live</text>
+
+  <rect x="680" y="33" width="80" height="24" rx="12" fill="#6c63ff"/>
+  <text x="720" y="49" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">Cart (2)</text>
+
+  <!-- Featured Hero Banner -->
+  <rect x="24" y="84" width="752" height="136" rx="14" fill="#151b2b" stroke="#6c63ff" stroke-opacity="0.35"/>
+  <rect x="44" y="102" width="110" height="20" rx="10" fill="#6c63ff" fill-opacity="0.25"/>
+  <text x="99" y="116" fill="#a5b4fc" font-family="monospace" font-size="9" font-weight="700" text-anchor="middle">FEATURED RELEASE</text>
+  <text x="44" y="148" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">Digital Gaming Marketplace</text>
+  <text x="44" y="170" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">ASP.NET Core 8 MVC 3-Tier • EF Core 9 • PayPal Checkout • BCrypt Security</text>
+  <rect x="44" y="184" width="114" height="24" rx="6" fill="url(#gs-accent)"/>
+  <text x="101" y="200" fill="#0b0f19" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" text-anchor="middle">Browse Library</text>
+
+  <!-- Decorative Controller Vector on Right of Banner -->
+  <g transform="translate(650, 152)" opacity="0.9">
+    <rect x="-65" y="-34" width="130" height="68" rx="28" fill="#1e293b" stroke="#00e5ff" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M-38,-8 v16 M-46,0 h16" stroke="#00e5ff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="34" cy="-8" r="4" fill="#6c63ff"/>
+    <circle cx="44" cy="2" r="4" fill="#22d3ee"/>
+    <circle cx="24" cy="2" r="4" fill="#10b981"/>
+    <circle cx="34" cy="12" r="4" fill="#f43f5e"/>
+  </g>
+
+  <!-- 3 Game Cards -->
+  <rect x="24" y="236" width="238" height="192" rx="12" fill="#151b2b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="38" y="250" width="210" height="92" rx="8" fill="#1e2640"/>
+  <rect x="48" y="260" width="54" height="18" rx="9" fill="#0b0f19" fill-opacity="0.8"/>
+  <text x="75" y="272" fill="#00e5ff" font-family="monospace" font-size="9" text-anchor="middle">ACTION</text>
+  <path d="M90,320 L130,278 L165,305 L195,282 L225,320 Z" fill="#6c63ff" fill-opacity="0.35"/>
+  <text x="38" y="366" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Cyber Horizon</text>
+  <text x="38" y="384" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Instant Key • Publisher Verified</text>
+  <text x="38" y="410" fill="#00e5ff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">$29.99</text>
+  <rect x="176" y="394" width="72" height="22" rx="6" fill="#6c63ff"/>
+  <text x="212" y="409" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">Add Cart</text>
+
+  <rect x="281" y="236" width="238" height="192" rx="12" fill="#151b2b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="295" y="250" width="210" height="92" rx="8" fill="#1b2838"/>
+  <rect x="305" y="260" width="44" height="18" rx="9" fill="#0b0f19" fill-opacity="0.8"/>
+  <text x="327" y="272" fill="#34d399" font-family="monospace" font-size="9" text-anchor="middle">RPG</text>
+  <circle cx="400" cy="296" r="24" fill="#00e5ff" fill-opacity="0.22" stroke="#00e5ff" stroke-opacity="0.5"/>
+  <text x="295" y="366" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Elden Legacy</text>
+  <text x="295" y="384" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Digital Library • Cloud Sync</text>
+  <text x="295" y="410" fill="#00e5ff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">$49.99</text>
+  <rect x="433" y="394" width="72" height="22" rx="6" fill="#6c63ff"/>
+  <text x="469" y="409" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">Add Cart</text>
+
+  <rect x="538" y="236" width="238" height="192" rx="12" fill="#151b2b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="552" y="250" width="210" height="92" rx="8" fill="#231b38"/>
+  <rect x="562" y="260" width="62" height="18" rx="9" fill="#0b0f19" fill-opacity="0.8"/>
+  <text x="593" y="272" fill="#a78bfa" font-family="monospace" font-size="9" text-anchor="middle">CHECKOUT</text>
+  <rect x="596" y="276" width="122" height="44" rx="8" fill="#0070ba" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="657" y="302" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">PayPal Integrated</text>
+  <text x="552" y="366" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Order &amp; Admin Panel</text>
+  <text x="552" y="384" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Role-Based Access &amp; Cart</text>
+  <text x="552" y="410" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Verified Flow</text>
+  <rect x="690" y="394" width="72" height="22" rx="6" fill="#0f172a" stroke="#00e5ff" stroke-opacity="0.5"/>
+  <text x="726" y="409" fill="#00e5ff" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">Details</text>
+</svg>
